@@ -1,3 +1,5 @@
+### Button Colors
+
 Buttons can be colored using the Custom CSS section in OBS.
 
 For example, these will turn the buttons gray.
@@ -16,3 +18,6 @@ For example, these will turn the buttons gray.
 * .btn[data-btn="Menu"] { background: #808080 }
 
 <img width="609" height="763" alt="image" src="https://github.com/user-attachments/assets/8f1f0055-3a30-4d84-8537-55760f713c37" />
+
+### Trail Color
+* :root { --trail-color: #FFFFFF; }
