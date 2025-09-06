@@ -1,9 +1,13 @@
 # Adding Trailpad to OBS
 
 1. Add a Browser source to your scene.
+<img width="388" height="647" alt="image" src="https://github.com/user-attachments/assets/676a36b5-1385-48fd-aae3-9feae214b551" />
 
 2. Open it's settings and enter this URL:
 https://chrisdejoya.github.io/2XKO-Overlay/2XKO_Trailpad.html
+
+<img width="1154" height="559" alt="image" src="https://github.com/user-attachments/assets/58e1ddcc-e740-49f3-a2c4-c571984db529" />
+
 
 3. Set the width and height to 750 x 400 to keep things tidy. (Note: You may want to change this when you start editing layouts.)
 
@@ -31,6 +35,9 @@ Resize text by pressing ctrl-[ or ctrl-] while a button is active.
 
 # Hide buttons with Custom CSS
 You can add these to the Custom CSS field in Trailpad's settings to hide buttons you don't want.
+
+<img width="332" height="196" alt="image" src="https://github.com/user-attachments/assets/ae422bb0-1337-4543-b4ac-c7def38f23cc" />
+<img width="334" height="133" alt="image" src="https://github.com/user-attachments/assets/40645242-62f1-47e9-96f9-8e484190a98b" />
 
 * .btn[data-btn="A"] { visibility: hidden }
 * .btn[data-btn="B"] { visibility: hidden }
