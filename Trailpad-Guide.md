@@ -6,8 +6,7 @@
 2. Open it's settings and enter this URL:
 https://chrisdejoya.github.io/2XKO-Overlay/2XKO_Trailpad.html
 
-<img width="1154" height="559" alt="image" src="https://github.com/user-attachments/assets/58e1ddcc-e740-49f3-a2c4-c571984db529" />
-
+<img width="637" height="169" alt="image" src="https://github.com/user-attachments/assets/360a833c-a48c-4a8f-8db2-0ad20363f08b" />
 
 3. Set the width and height to 750 x 400 to keep things tidy. (Note: You may want to change this when you start editing layouts.)
 
@@ -36,6 +35,7 @@ Resize text by pressing ctrl-[ or ctrl-] while a button is active.
 # Hide buttons with Custom CSS
 You can add these to the Custom CSS field in Trailpad's settings to hide buttons you don't want.
 
+<img width="479" height="132" alt="image" src="https://github.com/user-attachments/assets/d6b6083b-d56a-47f5-9875-01c4e2500dd5" />
 <img width="332" height="196" alt="image" src="https://github.com/user-attachments/assets/ae422bb0-1337-4543-b4ac-c7def38f23cc" />
 <img width="334" height="133" alt="image" src="https://github.com/user-attachments/assets/40645242-62f1-47e9-96f9-8e484190a98b" />
 
