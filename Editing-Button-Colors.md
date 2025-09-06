@@ -15,4 +15,4 @@ For example, these will turn the buttons gray.
 * .btn[data-btn="View"] { background: #808080 }
 * .btn[data-btn="Menu"] { background: #808080 }
 
-<img width="1144" height="616" alt="image" src="https://github.com/user-attachments/assets/2029825f-e257-476e-a5ab-f04a239eeb2c" />
+<img width="609" height="763" alt="image" src="https://github.com/user-attachments/assets/8f1f0055-3a30-4d84-8537-55760f713c37" />
