@@ -32,15 +32,15 @@ Resize text by pressing ctrl-[ or ctrl-] while a button is active.
 # Hide buttons with Custom CSS
 You can add these to the Custom CSS field in Trailpad's settings to hide buttons you don't want.
 
-* .btn[data-btn="A"] { visibility: hidden ];
-* .btn[data-btn="B"] { visibility: hidden ];
-* .btn[data-btn="X"] { visibility: hidden ];
-* .btn[data-btn="Y"] { visibility: hidden ];
-* .btn[data-btn="LB"] { visibility: hidden ];
-* .btn[data-btn="RB"] { visibility: hidden ];
-* .btn[data-btn="LT"] { visibility: hidden ];
-* .btn[data-btn="RT"] { visibility: hidden ];
-* .btn[data-btn="LS"] { visibility: hidden ];
-* .btn[data-btn="RS"] { visibility: hidden ];
-* .btn[data-btn="View"] { visibility: hidden ];
-* .btn[data-btn="Menu"] { visibility: hidden ];
+* .btn[data-btn="A"] { visibility: hidden }
+* .btn[data-btn="B"] { visibility: hidden }
+* .btn[data-btn="X"] { visibility: hidden }
+* .btn[data-btn="Y"] { visibility: hidden }
+* .btn[data-btn="LB"] { visibility: hidden }
+* .btn[data-btn="RB"] { visibility: hidden }
+* .btn[data-btn="LT"] { visibility: hidden }
+* .btn[data-btn="RT"] { visibility: hidden }
+* .btn[data-btn="LS"] { visibility: hidden }
+* .btn[data-btn="RS"] { visibility: hidden }
+* .btn[data-btn="View"] { visibility: hidden }
+* .btn[data-btn="Menu"] { visibility: hidden }
