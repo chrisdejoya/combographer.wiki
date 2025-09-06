@@ -1,7 +1,6 @@
 # Adding Trailpad to OBS
 
 1. Add a Browser source to your scene.
-<img width="388" height="647" alt="image" src="https://github.com/user-attachments/assets/676a36b5-1385-48fd-aae3-9feae214b551" />
 
 2. Open it's settings and enter this URL:
 https://chrisdejoya.github.io/2XKO-Overlay/2XKO_Trailpad.html
