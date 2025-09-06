@@ -16,6 +16,7 @@ That's it!
  
 # Customizing buttons
 Right-click on Trailpad and click 'Interact' to start customizing.
+Press Esc to reset everything back to default. (Note: You won't receive a warning message!)
 
 ### Button Labels
 Edit button labels by left-clicking on the text and start typing.
