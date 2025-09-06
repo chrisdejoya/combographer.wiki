@@ -1,3 +1,5 @@
+<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/a9fce805-58f6-4218-b3c0-90da263a596e" />
+
 # Adding Trailpad to OBS
 
 1. Add a Browser source to your scene.
@@ -13,6 +15,8 @@ https://chrisdejoya.github.io/2XKO-Overlay/2XKO_Trailpad.html
 
 That's it!
  
+
+
 # Customizing buttons
 Right-click on Trailpad and click 'Interact' to start customizing.
 Press Esc to reset everything back to default. (Note: You won't receive a warning message!)
@@ -31,6 +35,8 @@ Adjust the corner roundness with the bracket keys [/].
 
 ### Resizing Text
 Resize text by pressing ctrl-[ or ctrl-] while a button is active.
+
+
 
 # Hide buttons with Custom CSS
 You can add these to the Custom CSS field in Trailpad's settings to hide buttons you don't want.
