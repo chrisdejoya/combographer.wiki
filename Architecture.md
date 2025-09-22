@@ -1,10 +1,12 @@
 HTML
 * Container
-* Combo Name - Type
-* Character - Dropdown
-* Output - Graphical with Notation Toggle
-* Notation - Standard notation (Ctrl-C)
+* Combo Name - Type to Edit
+* Character - Dropdown list with most up-to-date characters (server side edit)
+* Output - Graphical with Notation Toggle, Single to Multi-line, Swiss font
+* Notation - Standard notation, Copy to clipboard from menu
 * Controls - Type, Move, Delete, Clear, Context Modify
+* Timeline - Mini-colored nodes
+* Config panel - Button mapping, Button labels/images, Profiles
 
 CSS
 * Container
@@ -28,3 +30,9 @@ JS
 * Save to file, Load from file (.JSON, including time data)
 * Copy notation to clipboard
 * Paste notation from clipboard
+
+CONFIG
+* External data
+* System settings
+* User settings
+* Save/load settings
