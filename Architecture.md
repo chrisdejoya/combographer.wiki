@@ -49,3 +49,15 @@ CONFIG
 
 IMAGES
 * Icon files
+
+FILE FORMAT
+* .JSON
+* Character
+* Combo Name
+* Frame-based
+* Nodes, States
+* Links
+* Human Editable
+
+i.e. 
+H (0.05) 2H (0.5) > (0.1) 8(S1+S2)
