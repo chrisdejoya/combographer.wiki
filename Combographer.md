@@ -8,6 +8,9 @@ Typing is timeline-based and will have a playback feature.
 You can scrub back and edit the notation to include modifiers like in-air etc.
 You can set the duration of the timeline, and scrub start and end points.
 
+CUSTOMIZABILITY
+Use CSS to point to connectors, symbols, arrows, background
+
 OUTPUT
 You can export the notation as plain text and paste it in chat, or on to different combo sites to generate images, store in databases, etc.
 You can save combo strings to use as playback on top of videos (You can edit the timing of the overlay)
