@@ -16,23 +16,36 @@ CSS
 * Modifiers
 
 JS
+* Detect controllers
+* Multiple controllers
+
+* Config panel
+* Button mapping
+* Keyboard mapping
+* Display mapping
+* Save controller profiles
+* Save user settings
+* Credits, brand
+
 * Enter inputs
+* Parse to notation
+* Parse to graphical
+
 * Start/Stop Timeline
 * Scroll timeline
 * Edit inputs
+* Context sensitivity
 
-* Multiple controllers
-* Save controller profiles
-* Button mapping
-* Keyboard mapping
-
-* Autosave
-* Save to file, Load from file (.JSON, including time data)
 * Copy notation to clipboard
 * Paste notation from clipboard
+* Autosave
+* Save to file, Load from file (.JSON, including time data)
 
 CONFIG
 * External data
 * System settings
 * User settings
 * Save/load settings
+
+IMAGES
+* Icon files
